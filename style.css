@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ body {
+    background: radial-gradient(52.5% 100% at 50% 0%, #474851 0%, #191A22 100%);
+
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    text-align: center;
+    
+    gap: 20px;
+}
+
+.box h2{
+   font-size: 140px;
+   background: linear-gradient(90deg, #FF75C3 0%, #FFA647 20%, #FFE83F 40%, #9FFF5B 60%, #70E2FF 80%, #CD93FF 100%);
+font-family: Roboto Condensed;
+font-weight: 700;
+font-size: 144px;
+line-height: 110.00000000000001%;
+letter-spacing: 0%;
+text-transform: uppercase;
+
+}
+
+.box h3{
+    font-size: 49px;
+    color: #FFFFFF;
+margin-top: 50px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+}
+.text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
